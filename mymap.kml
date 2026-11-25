@@ -1,0 +1,703 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>mymap</name>
+    <description/>
+    <Style id="icon-1899-0097A7-nodesc-normal">
+      <IconStyle>
+        <color>ffa79700</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1899-0097A7-nodesc-highlight">
+      <IconStyle>
+        <color>ffa79700</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1899-0097A7-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-0097A7-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-0097A7-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1899-0288D1-normal">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1899-0288D1-highlight">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1899-0288D1">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-0288D1-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-0288D1-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1899-9C27B0-normal">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1899-9C27B0-highlight">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1899-9C27B0">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-9C27B0-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-9C27B0-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1899-A52714-normal">
+      <IconStyle>
+        <color>ff1427a5</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1899-A52714-highlight">
+      <IconStyle>
+        <color>ff1427a5</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1899-A52714">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-A52714-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-A52714-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>青ブタ</name>
+      <Placemark>
+        <name>新江ノ島水族館</name>
+        <description><![CDATA[作品名: 青ブタ<br>エリア: 江ノ島周辺<br>詳細: デートスポット]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>青ブタ</value>
+          </Data>
+          <Data name="エリア">
+            <value>江ノ島周辺</value>
+          </Data>
+          <Data name="詳細">
+            <value>デートスポット</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.4794117,35.3101938,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>展望台広場ウッドデッキ</name>
+        <description><![CDATA[作品名: 青ブタ<br>エリア: 江ノ島周辺<br>詳細: 古賀の告白]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>青ブタ</value>
+          </Data>
+          <Data name="エリア">
+            <value>江ノ島周辺</value>
+          </Data>
+          <Data name="詳細">
+            <value>古賀の告白</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.4807355,35.2995554,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>七里ヶ浜</name>
+        <description><![CDATA[作品名: 青ブタ<br>エリア: 江ノ島周辺<br>詳細: 原点]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>青ブタ</value>
+          </Data>
+          <Data name="エリア">
+            <value>江ノ島周辺</value>
+          </Data>
+          <Data name="詳細">
+            <value>原点</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.51054,35.3050526,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>七里ヶ浜高等学校</name>
+        <description><![CDATA[作品名: 青ブタ<br>エリア: 江ノ島周辺<br>詳細: 母校]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>青ブタ</value>
+          </Data>
+          <Data name="エリア">
+            <value>江ノ島周辺</value>
+          </Data>
+          <Data name="詳細">
+            <value>母校</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.5128185,35.3053971,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>藤沢駅</name>
+        <description><![CDATA[作品名: 青ブタ<br>エリア: 藤沢駅周辺<br>詳細: 青ブタと言ったらここ！]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>青ブタ</value>
+          </Data>
+          <Data name="エリア">
+            <value>藤沢駅周辺</value>
+          </Data>
+          <Data name="詳細">
+            <value>青ブタと言ったらここ！</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.4876304,35.3392477,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>御所ヶ谷公園</name>
+        <description><![CDATA[作品名: 青ブタ<br>エリア: 藤沢駅周辺<br>詳細: 尻をけり合った仲]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>青ブタ</value>
+          </Data>
+          <Data name="エリア">
+            <value>藤沢駅周辺</value>
+          </Data>
+          <Data name="詳細">
+            <value>尻をけり合った仲</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.4932853,35.3432155,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>藤沢市総合市民図書館</name>
+        <description><![CDATA[作品名: 青ブタ<br>エリア: 藤沢駅周辺<br>詳細: 野生のバニーガールに会う]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>青ブタ</value>
+          </Data>
+          <Data name="エリア">
+            <value>藤沢駅周辺</value>
+          </Data>
+          <Data name="詳細">
+            <value>野生のバニーガールに会う</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.4730332,35.3956679,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>本鵠沼</name>
+        <description><![CDATA[作品名: 青ブタ<br>エリア: 藤沢駅周辺<br>詳細: ふたばぁあああああああ]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>青ブタ</value>
+          </Data>
+          <Data name="エリア">
+            <value>藤沢駅周辺</value>
+          </Data>
+          <Data name="詳細">
+            <value>ふたばぁあああああああ</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.4748284,35.3307343,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>鎌倉高校前駅</name>
+        <description><![CDATA[作品名: 青ブタ<br>エリア: 江ノ島周辺<br>詳細: CM撮影]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>青ブタ</value>
+          </Data>
+          <Data name="エリア">
+            <value>江ノ島周辺</value>
+          </Data>
+          <Data name="詳細">
+            <value>CM撮影</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.5005426,35.3067286,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>デニーズ 藤沢北口店</name>
+        <description><![CDATA[作品名: 青ブタ<br>エリア: 藤沢駅周辺<br>詳細: 作太のバイト先]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>青ブタ</value>
+          </Data>
+          <Data name="エリア">
+            <value>藤沢駅周辺</value>
+          </Data>
+          <Data name="詳細">
+            <value>作太のバイト先</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.4837675,35.3415387,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>ドン・キホーテ 藤沢駅南口店</name>
+        <description><![CDATA[作品名: 青ブタ<br>エリア: 藤沢駅周辺<br>詳細: 仲が青ブタで染まっている]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>青ブタ</value>
+          </Data>
+          <Data name="エリア">
+            <value>藤沢駅周辺</value>
+          </Data>
+          <Data name="詳細">
+            <value>仲が青ブタで染まっている</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.4892432,35.3375902,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>七里ヶ浜駅</name>
+        <description><![CDATA[作品名: 青ブタ<br>エリア: 江ノ島周辺<br>詳細: よく映る駅]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>青ブタ</value>
+          </Data>
+          <Data name="エリア">
+            <value>江ノ島周辺</value>
+          </Data>
+          <Data name="詳細">
+            <value>よく映る駅</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.5101681,35.3062269,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Mont Blanc Stand</name>
+        <description><![CDATA[作品名: 青ブタ<br>エリア: 鎌倉<br>詳細: モンブランがうまい]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>青ブタ</value>
+          </Data>
+          <Data name="エリア">
+            <value>鎌倉</value>
+          </Data>
+          <Data name="詳細">
+            <value>モンブランがうまい</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.5512393,35.3157146,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>辻堂</name>
+        <description><![CDATA[作品名: 青ブタ<br>エリア: 辻堂<br>詳細: のどかのライブ場所]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>青ブタ</value>
+          </Data>
+          <Data name="エリア">
+            <value>辻堂</value>
+          </Data>
+          <Data name="詳細">
+            <value>のどかのライブ場所</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.446772,35.3375796,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>SAO</name>
+      <Placemark>
+        <name>明治神宮</name>
+        <description><![CDATA[作品名: SAO<br>エリア: 原宿駅周辺<br>詳細: 白いユナと仮想空間で出会った場所。]]></description>
+        <styleUrl>#icon-1899-A52714</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>SAO</value>
+          </Data>
+          <Data name="エリア">
+            <value>原宿駅周辺</value>
+          </Data>
+          <Data name="詳細">
+            <value>白いユナと仮想空間で出会った場所。</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.6992955,35.6764673,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>国立代々木競技場 第一体育館</name>
+        <description><![CDATA[作品名: SAO<br>エリア: 原宿駅周辺<br>詳細: エイジにより召喚されたSAOボスモンスターとクライン達が戦っていた場所。]]></description>
+        <styleUrl>#icon-1899-A52714</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>SAO</value>
+          </Data>
+          <Data name="エリア">
+            <value>原宿駅周辺</value>
+          </Data>
+          <Data name="詳細">
+            <value>エイジにより召喚されたSAOボスモンスターとクライン達が戦っていた場所。</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.700127,35.6676742,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>渋谷門展望デッキ</name>
+        <description><![CDATA[作品名: SAO<br>エリア: 原宿駅周辺<br>詳細: キリトが幽霊と初めて遭遇したシーン。]]></description>
+        <styleUrl>#icon-1899-A52714</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>SAO</value>
+          </Data>
+          <Data name="エリア">
+            <value>原宿駅周辺</value>
+          </Data>
+          <Data name="詳細">
+            <value>キリトが幽霊と初めて遭遇したシーン。</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.6967468,35.6684259,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>代々木公園 イベント広場</name>
+        <description><![CDATA[作品名: SAO<br>エリア: 原宿駅周辺<br>詳細: アスナがSAOボスモンスターとの戦闘のためにやってきた場所。]]></description>
+        <styleUrl>#icon-1899-A52714</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>SAO</value>
+          </Data>
+          <Data name="エリア">
+            <value>原宿駅周辺</value>
+          </Data>
+          <Data name="詳細">
+            <value>アスナがSAOボスモンスターとの戦闘のためにやってきた場所。</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.6968112,35.6679466,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>恵比寿ガーデンプレイス</name>
+        <description><![CDATA[作品名: SAO<br>エリア: 未登録<br>詳細: SAOボスモンスターとの戦闘に参加するため、アスナ、シリカ、リズがやってきた場所。]]></description>
+        <styleUrl>#icon-1899-A52714</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>SAO</value>
+          </Data>
+          <Data name="エリア">
+            <value>未登録</value>
+          </Data>
+          <Data name="詳細">
+            <value>SAOボスモンスターとの戦闘に参加するため、アスナ、シリカ、リズがやってきた場所。</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.7138213,35.6424974,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>東京ドームシティ</name>
+        <description><![CDATA[作品名: SAO<br>エリア: 未登録<br>詳細: キリトがシノンと共に、SAOボスモンスターと戦うシーン。]]></description>
+        <styleUrl>#icon-1899-A52714</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>SAO</value>
+          </Data>
+          <Data name="エリア">
+            <value>未登録</value>
+          </Data>
+          <Data name="詳細">
+            <value>キリトがシノンと共に、SAOボスモンスターと戦うシーン。</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.7518909,35.7056175,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>秋葉原UDX付近</name>
+        <description><![CDATA[作品名: SAO<br>エリア: 秋葉原<br>詳細: SAOボスモンスターとの戦闘に参加するため、キリトとアスナがやってきた場所。]]></description>
+        <styleUrl>#icon-1899-A52714</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>SAO</value>
+          </Data>
+          <Data name="エリア">
+            <value>秋葉原</value>
+          </Data>
+          <Data name="詳細">
+            <value>SAOボスモンスターとの戦闘に参加するため、キリトとアスナがやってきた場所。</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.7729158,35.6995345,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>竹芝埠頭</name>
+        <description><![CDATA[作品名: SAO<br>エリア: 未登録<br>詳細: キリトがSAOボスモンスターを倒して回っていたシーンで、エイジに遭遇するシーン。]]></description>
+        <styleUrl>#icon-1899-A52714</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>SAO</value>
+          </Data>
+          <Data name="エリア">
+            <value>未登録</value>
+          </Data>
+          <Data name="詳細">
+            <value>キリトがSAOボスモンスターを倒して回っていたシーンで、エイジに遭遇するシーン。</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.7629193,35.6545611,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>冴えカノ</name>
+      <Placemark>
+        <name>都電雑司ヶ谷駅</name>
+        <description><![CDATA[作品名: 冴えカノ<br>エリア: 未登録<br>詳細: 色々なやりとりはこの駅のイス]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>冴えカノ</value>
+          </Data>
+          <Data name="エリア">
+            <value>未登録</value>
+          </Data>
+          <Data name="詳細">
+            <value>色々なやりとりはこの駅のイス</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.7179953,35.7242202,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>のぞき坂</name>
+        <description><![CDATA[作品名: 冴えカノ<br>エリア: 未登録<br>詳細: この作品にとってとても重要な坂]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>冴えカノ</value>
+          </Data>
+          <Data name="エリア">
+            <value>未登録</value>
+          </Data>
+          <Data name="詳細">
+            <value>この作品にとってとても重要な坂</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.7139032,35.7176385,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>高戸橋</name>
+        <description><![CDATA[作品名: 冴えカノ<br>エリア: 未登録<br>詳細: 劇場版のラストシーンで二人が歩いていた橋]]></description>
+        <styleUrl>#icon-1899-9C27B0</styleUrl>
+        <ExtendedData>
+          <Data name="作品名">
+            <value>冴えカノ</value>
+          </Data>
+          <Data name="エリア">
+            <value>未登録</value>
+          </Data>
+          <Data name="詳細">
+            <value>劇場版のラストシーンで二人が歩いていた橋</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            139.7114466,35.7147534,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>東海大学</name>
+      <Placemark>
+        <name>1号館</name>
+        <styleUrl>#icon-1899-0097A7-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            139.2735644,35.3659655,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
