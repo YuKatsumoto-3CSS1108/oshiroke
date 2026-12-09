@@ -10,17 +10,38 @@ from route import get_shortest_route
 # ページ全体の設定（ワイドモード）
 st.set_page_config(layout="wide", page_title="オシロケ - 聖地巡礼ナビ")
 
+# GoogleマイマップのKML直接取得URL（mid= の後ろを自分のマップIDに変更）
+MYMAP_KML_URL = "https://www.google.com/maps/d/kml?mid=1iTI00qMMh64wMLaHyeLZzWS58W2mFlY&hl=ja&ll=35.36711238661747%2C139.2850327602514&z=16&forcekml=1"
+LOCAL_KML_PATH = "mymap.kml"
 
-# --- 1. KMLデータのパース関数 ---
-@st.cache_data
-def load_kml_data(kml_file_path):
-    with open(kml_file_path, "r", encoding="utf-8") as f:
-      soup = BeautifulSoup(f.read(), "xml")
 
+# --- 1. GoogleマイマップからKMLを直接読み込む関数 ---
+@st.cache_data(ttl=60)  # 60秒ごとに自動で最新データを再取得
+def load_kml_data(kml_url, fallback_path=LOCAL_KML_PATH):
+    xml_text = None
+    data_source = "ローカル (mymap.kml)"
+
+    # マップIDが設定されていればGoogleマイマップから取得を試みる
+    if "あなたのマップID" not in kml_url:
+        try:
+            res = requests.get(kml_url, timeout=10)
+            res.raise_for_status()
+            res.encoding = "utf-8"  # 日本語の文字化け防止
+            if "<kml" in res.text:
+                xml_text = res.text
+                data_source = "Googleマイマップ (自動連携)"
+        except Exception:
+            pass
+
+    # 取得失敗または未設定時はローカルのバックアップファイルを使用
+    if xml_text is None:
+        with open(fallback_path, "r", encoding="utf-8") as f:
+            xml_text = f.read()
+
+    soup = BeautifulSoup(xml_text, "xml")
     spots = []
-    placemarks = soup.find_all("Placemark")
 
-    for pm in placemarks:
+    for pm in soup.find_all("Placemark"):
         name_tag = pm.find("name")
         name = name_tag.text.strip() if name_tag else "名称不明"
 
@@ -38,8 +59,7 @@ def load_kml_data(kml_file_path):
 
         ext_data = pm.find("ExtendedData")
         if ext_data:
-            data_tags = ext_data.find_all(["Data", "SimpleData"])
-            for d in data_tags:
+            for d in ext_data.find_all(["Data", "SimpleData"]):
                 attr_name = d.get("name", "")
                 val_tag = d.find("value")
                 val_text = val_tag.text.strip() if val_tag else d.text.strip()
@@ -62,10 +82,11 @@ def load_kml_data(kml_file_path):
             }
         )
 
-    return spots
+    return spots, data_source
 
 
 # --- 2. OSRMから実道路の徒歩ルートを取得する関数 ---
+@st.cache_data(ttl=3600)  # 同一ルートの重複リクエストを防止
 def get_osrm_route(route_spots):
     """
     最適ルートのリストを受け取り、OSRMから実際の徒歩道路に沿った
@@ -134,8 +155,8 @@ def reset_route():
 
 
 # --- 5. データの読み込みと統合 ---
-spots_data = load_kml_data("mymap.kml")
-spots_data = spots_data + st.session_state.added_spots
+base_spots, data_source = load_kml_data(MYMAP_KML_URL)
+spots_data = base_spots + st.session_state.added_spots
 anime_list = sorted(list(set([spot["作品名"] for spot in spots_data])))
 
 
@@ -251,9 +272,23 @@ with st.sidebar:
 
         st.markdown(f"### [🗺️ Googleマップでナビを開始する]({gmaps_url})")
 
+        if len(best_route) > 11:
+            st.info(
+                "※ Googleマップの仕様上、12箇所以上のルートは一部経由地が省略される場合があります。"
+            )
+
+    # マイマップデータの手動再取得ボタンと現在の取得元表示
+    st.write("---")
+    st.caption(f"読み込み元: {data_source}")
+    if st.button("🔄 マイマップから最新データを再取得"):
+        load_kml_data.clear()
+        reset_route()
+        st.rerun()
+
 
 # --- 7. メインエリア（地図表示） ---
 st.title("📍 聖地巡礼ナビ「オシロケ」")
+st.caption("※ スマホでご覧の方は、左上の「>」から作品・聖地を選択してください。")
 
 # 中心座標とズームの動的計算
 if selected_spots_data:
